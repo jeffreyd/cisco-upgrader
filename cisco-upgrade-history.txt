@@ -1,0 +1,6 @@
+CISCO UPGRADE SESSION HISTORY
+==============================
+
+User: For this session, please write everything I ask and everything you reply to a file called cisco-upgrade-history.txt
+
+User: Okay, I need you to write a python script that will read in a CSV file full of ip addresses, usernames & passwords, each row representing a Cisco firewall. The script should loop over the totality of the firewalls (preferably in a multiprocessing pool) and connect to each of them, determine the newest version of the OS that can be installed and then install it.
